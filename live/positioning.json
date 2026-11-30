@@ -1,41 +1,41 @@
 {
-  "reportDate": "23/11/2026 06:58",
+  "reportDate": "30/11/2026 06:58",
   "weeks": [
-    "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
   ],
   "activity": {
     "Factorial": {
-      "prev": 6,
+      "prev": 7,
       "now": 7
     },
     "Personio": {
-      "prev": 8,
-      "now": 9
+      "prev": 9,
+      "now": 4
     },
     "TeamSystem": {
-      "prev": 3,
-      "now": 7
+      "prev": 7,
+      "now": 3
     },
     "StepsConnect": {
-      "prev": 2,
+      "prev": 1,
       "now": 1
     },
     "Altamira": {
-      "prev": 3,
+      "prev": 4,
       "now": 4
     },
     "nCore HR": {
-      "prev": 2,
-      "now": 4
+      "prev": 4,
+      "now": 3
     },
     "Teamtailor": {
-      "prev": 0,
-      "now": 1
+      "prev": 1,
+      "now": 0
     },
     "Inrecruiting": {
       "prev": 1,
-      "now": 1
+      "now": 0
     },
     "Arca24": {
       "prev": 0,
@@ -44,45 +44,45 @@
   },
   "instagram": {
     "@cving_app": [
-      13288,
-      13290
+      13290,
+      13308
     ],
     "@factorial": [
-      87754,
-      88927
+      88927,
+      89777
     ],
     "@ncorehr": [
-      1163,
-      1161
+      1161,
+      1160
     ],
     "@stepsconnect_it": [
-      1153,
-      1151
+      1151,
+      1150
     ],
     "@wework": [
-      593554,
-      593024
+      593024,
+      592636
     ],
     "@zucchetti_official": [
-      4867,
-      4899
+      4899,
+      4921
     ],
     "@personio_hr": [
-      15588,
-      15587
+      15587,
+      15612
     ],
     "@altamirahrm": [
-      1870,
-      1938
+      1938,
+      1986
     ],
     "@arca24_hr": [
-      187,
-      186
+      186,
+      187
     ],
     "@siamo_jethr": [
-      41629,
-      42892
+      42892,
+      44100
     ]
   },
-  "updatedAt": "2026-11-23T07:30:46Z"
+  "updatedAt": "2026-11-30T08:10:47Z"
 }
